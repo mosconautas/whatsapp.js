@@ -5,11 +5,15 @@
     "types": "src/index.ts",
     "keywords": [],
     "author": "DouglasSerena",
-    "description": "This is a whatsapp for creating plugins for the mosconautas",
+    "description": "Integração com WhatsApp via Baileys",
     "license": "GPL-3.0",
+    "publishConfig": {
+        "access": "public",
+        "registry": "https://registry.npmjs.org"
+    },
     "repository": {
         "type": "git",
-        "url": "git@github.com:mosconautas/whatsapp.js.git"
+        "url": "git+https://github.com/mosconautas/whatsapp.js.git"
     },
     "scripts": {
         "build": "tsc -p tsconfig.build.json",
@@ -35,5 +39,9 @@
         "cache-manager": "4.0.1",
         "qrcode-terminal": "^0.12.0",
         "@mosconautas/chat": "^0.0.1-alpha.0"
+    },
+    "homepage": "https://github.com/mosconautas/whatsapp.js#readme",
+    "bugs": {
+        "url": "https://github.com/mosconautas/whatsapp.js/issues"
     }
 }
